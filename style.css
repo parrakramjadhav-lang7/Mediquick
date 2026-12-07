@@ -1,0 +1,139 @@
+
+/* Basic Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8fc;
+    color: #243b53;
+}
+
+/* Navigation */
+nav {
+    background-color: #ffffff;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #1769aa;
+}
+
+nav a {
+    text-decoration: none;
+    color: #243b53;
+    margin-left: 20px;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #dceeff;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #14558c;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+button {
+    background-color: #1769aa;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #104b7a;
+}
+
+/* Services */
+#services {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+#services h2 {
+    margin-bottom: 30px;
+}
+
+.services {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #d5e0ea;
+    flex: 1;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #1769aa;
+}
+
+.card p {
+    margin-bottom: 20px;
+}
+
+/* Contact */
+#contact {
+    background-color: #e4f1fc;
+    text-align: center;
+    padding: 40px;
+}
+
+#contact h2 {
+    margin-bottom: 15px;
+}
+
+#contact p {
+    margin: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #14558c;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 650px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    .services {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
