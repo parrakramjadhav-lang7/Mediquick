@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediQuick - Healthcare Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <h2>MediQuick</h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <h1>Healthcare Made Simple.</h1>
+        <p>Ambulance, medicines and home checkups
+           all in one place.</p>
+        <button onclick="showMessage()">
+            Get Started
+        </button>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2>Our Services</h2>
+
+        <div class="services">
+
+            <div class="card">
+                <h3>🚑 Quick Ambulance</h3>
+                <p>Request emergency ambulance assistance.</p>
+                <button onclick="requestAmbulance()">
+                    Request Now
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>💊 Quick Medicine</h3>
+                <p>Find essential medicines easily.</p>
+                <button onclick="showMedicine()">
+                    View Medicines
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>🩺 Home Checkup</h3>
+                <p>Book a doctor for a home visit.</p>
+                <button onclick="bookCheckup()">
+                    Book Now
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: support@mediquick.com</p>
+        <p>Phone: +91 98765 43210</p>
+    </section>
+
+    <footer>
+        <p>© 2026 MediQuick. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
